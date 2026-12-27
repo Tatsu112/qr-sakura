@@ -1,5 +1,7 @@
 # Sakura QR 🌸
 
+**[▶ เปิดเล่นได้เลยที่ tatsu112.github.io/qr-sakura](https://tatsu112.github.io/qr-sakura/)**
+
 เว็บสร้าง QR code ที่ซ่อนอยู่ในสวนซากุระดินปั้นสามมิติ แตะที่ต้นไม้ ต้นไม้จะพับเก็บ แล้วพื้นสวนจะกลายเป็น QR code
 
 *A 3D clay sakura garden that turns into a QR code when you tap the tree. Plain HTML and three.js, no build step. The interface is in Thai.*
